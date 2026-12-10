@@ -1,6 +1,6 @@
-## Data Analyst → Data Engineer / RPA Developer
+## Hey there! 👋
 
-Data Analyst with **4+ years of experience** in the FMCG, Retail and Finance sectors, providing data related insights.
+I'm a Data Analyst with **4+ years of experience** in the FMCG, Retail and Finance sectors, providing data related insights.
 
 - **Data Analytics:** SQL, Python, Power BI, Excel, Think-cell
 
